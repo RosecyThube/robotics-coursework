@@ -8,7 +8,7 @@ def main() -> None:
     image = np.full((300, 300, 3), (0, 255, 0), dtype=np.uint8)
     cv2.putText(
         image,
-        "Hello OpenCV!",
+        "Hello Robotics!",
         (20, 150),
         cv2.FONT_HERSHEY_SIMPLEX,
         0.8,
